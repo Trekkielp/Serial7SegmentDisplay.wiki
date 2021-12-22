@@ -4,4 +4,4 @@ Test document, for testing text formatting and such.  I don't expect to actually
 
 Test of saving a page.  
 
-Attempt to embed a link to second page.  
+Attempt to embed a link to [second page](https://github.com/Trekkielp/Serial7SegmentDisplay/wiki/Second-page).  
